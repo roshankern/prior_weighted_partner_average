@@ -9,6 +9,7 @@ Each prior dataset, such as a gene network, a protein embedding or a CRISPR scre
 
 > **Figure 1.** (A) How PWPA is trained. Each prior gets one gate, and the gates weigh the partner average that predicts each training knockdown from the others. Recursive feature elimination (RFE) drops the prior with the smallest gate and refits, and the size is the smallest set whose held-out loss is within one standard error of the fit on all priors.
 > (B) PWPA and the models in PIE's paper on PIE's benchmark of unseen knockdowns in seen contexts (Replogle–Nadig, four cell lines), with PIE's splits and metric code. The first five models are PIE's published values. PWPA uses PIE's five genetic knowledge sources as its priors. Mean over 4 folds ± 1 standard error.
+> (C) What PIE and PWPA cost to train on one fold of PIE's benchmark (K562 held out): PIE on one L40S GPU, PWPA on CPUs only, priced at AWS on-demand rates. Bottom left: test AUPRC against training time; the dot is the model each keeps, and PWPA's curve follows its first fit, on all five priors, with the dashed line spanning the RFE refits that follow. Bottom right: test AUPRC against the number of training knockdowns per cell line. b is the context mean; shading is a 95% bootstrap interval over test knockdowns. Details in [`2.train_test`](2.train_test/README.md#training-cost).
 
 ## Modules
 
