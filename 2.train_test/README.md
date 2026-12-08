@@ -24,12 +24,13 @@ The context mean, the baseline, predicts the mean training knockdown of the cont
 
 ## PIE's benchmark
 
-![PIE benchmark](figures/main_figure.png)
+![PIE benchmark](figures/pie_benchmark.png)
 
 > Unseen knockdowns in seen contexts (Replogle–Nadig, four cell lines), with PIE's processed arrays, splits and metric code.
 > The first five bars are PIE's published values.
 > PWPA uses PIE's five genetic knowledge sources as its priors, the same gene information PIE gets.
-> Panel C is the training cost on one fold, from [`4.training_cost.ipynb`](4.training_cost.ipynb) (see [Training cost](#training-cost)).
+
+[`0.pie_benchmark.ipynb`](0.pie_benchmark.ipynb) also draws [`figures/main_figure.png`](figures/main_figure.png), the repository's overview figure in the [top-level README](../README.md): the training diagram, this benchmark, and the [training cost](#training-cost).
 
 ## Eight datasets
 
